@@ -40,3 +40,6 @@
 2. <img width="984" height="151" alt="image" src="https://github.com/user-attachments/assets/1e485400-9688-41e2-8276-24cc2e329f57" />
 3. <img width="1003" height="200" alt="image" src="https://github.com/user-attachments/assets/6b88beb3-9f27-46c3-9a4f-d8a4c3b0f03c" />
 
+## Скриншот работы consumer.py после отключения первой ноды:
+
+<img width="511" height="113" alt="image" src="https://github.com/user-attachments/assets/4b406b82-6ed3-4a78-89ce-793585f0eee1" />
